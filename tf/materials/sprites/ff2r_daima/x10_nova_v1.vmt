@@ -1,0 +1,7 @@
+"Sprite"
+{
+    "$spriteorientation" "vp_parallel"
+    "$spriteorigin" "[ 0.5 0.5 ]"
+    "$basetexture" "sprites/ff2r_daima/x10_nova_v1"
+    "$nosrgb" "1"
+}
