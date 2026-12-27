@@ -1,6 +1,0 @@
-"VertexLitGeneric"
-{
-    "$basetexture" "models/freak_fortress_2/goku_daima/sole"
-    "$halflambert" "1"
-    "$lightwarptexture" "models/player/pyro/pyro_lightwarp"
-}
